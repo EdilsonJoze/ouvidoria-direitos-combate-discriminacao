@@ -1,0 +1,258 @@
+# 🤝 Guia de Contribuição
+
+Obrigado pelo interesse em contribuir com o projeto **Ouvidoria de Direitos e Combate à Discriminação**!
+
+Toda contribuição é bem-vinda. Acreditamos que a tecnologia pode desempenhar um papel importante na promoção da cidadania, na defesa dos direitos humanos e no combate às diferentes formas de discriminação.
+
+Este documento apresenta as diretrizes para colaborar com o desenvolvimento, manutenção e evolução da plataforma.
+
+## 📌 1. Como contribuir?
+
+Existem diferentes maneiras de contribuir com o projeto:
+
+- Identificando e reportando erros (bugs).
+- Sugerindo novas funcionalidades.
+- Melhorando a documentação.
+- Desenvolvendo novos recursos.
+- Corrigindo problemas de segurança.
+- Aprimorando a interface e a acessibilidade.
+- Realizando testes e melhorias no código existente.
+
+Antes de iniciar uma contribuição, recomendamos verificar as Issues abertas para evitar trabalhos duplicados.
+
+## 🚀 2. Preparando o ambiente
+
+Para contribuir com o projeto, é necessário possuir:
+
+- Git instalado.
+- PHP 8 ou versão compatível com o projeto.
+- MySQL.
+- Servidor Apache ou equivalente.
+- Editor de código de sua preferência.
+- Conta no GitHub.
+
+### Faça um fork do projeto
+
+Crie uma cópia do repositório para sua conta do GitHub utilizando a opção **Fork**.
+
+Em seguida, clone o repositório:
+
+```bash
+git clone https://github.com/SEU-USUARIO/ouvidoria-direitos-combate-discriminacao.git
+```
+
+Acesse a pasta:
+
+```bash
+cd ouvidoria-direitos-combate-discriminacao
+```
+
+Configure o repositório original como remoto:
+
+```bash
+git remote add upstream https://github.com/REPOSITORIO-ORIGINAL/ouvidoria-direitos-combate-discriminacao.git
+```
+
+## 🌿 3. Padrão de branches
+
+Para manter a organização do desenvolvimento, recomendamos utilizar os seguintes padrões:
+
+| Branch | Finalidade |
+|---|---|
+| `main` | Versão estável do projeto |
+| `develop` | Desenvolvimento e integração |
+| `feature/nome` | Implementação de funcionalidades |
+| `fix/nome` | Correção de problemas |
+| `docs/nome` | Atualização da documentação |
+| `refactor/nome` | Refatoração do código |
+
+Exemplo de criação de uma branch:
+
+```bash
+git checkout develop
+git pull upstream develop
+git checkout -b feature/cadastro-manifestacoes
+```
+
+## 📝 4. Padrão de commits
+
+Para facilitar o acompanhamento das alterações, recomendamos utilizar mensagens de commit objetivas e padronizadas.
+
+| Tipo | Descrição |
+|---|---|
+| `feat` | Nova funcionalidade |
+| `fix` | Correção de erros |
+| `docs` | Alterações na documentação |
+| `style` | Ajustes de formatação |
+| `refactor` | Melhorias na estrutura do código |
+| `test` | Inclusão ou alteração de testes |
+| `chore` | Tarefas de manutenção |
+
+Exemplos:
+
+```bash
+git commit -m "feat: adiciona cadastro de manifestações"
+```
+
+```bash
+git commit -m "fix: corrige validação do formulário"
+```
+
+```bash
+git commit -m "docs: atualiza documentação do projeto"
+```
+
+## 💻 5. Padrões de desenvolvimento
+
+Para manter a qualidade e a organização do código, algumas práticas devem ser seguidas:
+
+- Utilizar nomes de variáveis, funções e classes claros.
+- Manter o código organizado e legível.
+- Evitar duplicação desnecessária de código.
+- Separar responsabilidades entre os componentes.
+- Validar os dados recebidos pelo sistema.
+- Priorizar soluções simples e eficientes.
+- Documentar funcionalidades complexas.
+- Garantir compatibilidade com a arquitetura existente.
+
+### Front-end
+
+- Manter consistência visual entre as páginas.
+- Priorizar layouts responsivos.
+- Utilizar HTML semântico.
+- Garantir boa experiência de navegação.
+- Considerar diretrizes de acessibilidade.
+
+### Back-end
+
+- Organizar as responsabilidades entre controllers, models e services.
+- Utilizar consultas preparadas no banco de dados.
+- Validar os dados no servidor.
+- Proteger rotas e informações administrativas.
+- Evitar exposição de informações sensíveis.
+
+### Banco de dados
+
+- Utilizar nomes descritivos para tabelas e colunas.
+- Definir corretamente chaves primárias e estrangeiras.
+- Documentar alterações estruturais.
+- Evitar armazenamento desnecessário de dados pessoais.
+- Utilizar migrations para controlar alterações no esquema.
+
+## 🧪 6. Testes
+
+Toda contribuição que altere o comportamento do sistema deve ser testada antes do envio.
+
+Verifique:
+
+- Funcionamento da funcionalidade implementada.
+- Validação dos formulários.
+- Integridade das informações.
+- Compatibilidade com funcionalidades existentes.
+- Comportamento em diferentes dispositivos.
+- Segurança das operações realizadas.
+
+Quando aplicável, inclua testes automatizados para as novas funcionalidades.
+
+## 🔐 7. Segurança e proteção de dados
+
+Por se tratar de uma plataforma voltada ao recebimento de manifestações relacionadas a direitos humanos e discriminação, a segurança deve ser uma prioridade.
+
+Todos os colaboradores devem respeitar os seguintes princípios:
+
+- Não publicar dados pessoais ou sensíveis.
+- Não utilizar denúncias reais em ambientes de desenvolvimento.
+- Não compartilhar credenciais ou senhas.
+- Não enviar arquivos `.env` ao repositório.
+- Não expor informações de usuários.
+- Não realizar alterações que comprometam a privacidade.
+- Seguir as diretrizes da Lei Geral de Proteção de Dados (LGPD).
+
+Caso identifique uma vulnerabilidade, evite divulgá-la publicamente em uma Issue. Procure os responsáveis pelo projeto por um canal privado.
+
+## 🔄 8. Enviando um Pull Request
+
+Após concluir suas alterações, siga os passos:
+
+### Atualize seu código
+
+```bash
+git add .
+git commit -m "feat: descreva sua contribuição"
+```
+
+### Envie sua branch
+
+```bash
+git push origin feature/nome-da-funcionalidade
+```
+
+### Abra um Pull Request
+
+No GitHub:
+
+1. Acesse seu repositório.
+2. Selecione a opção **Compare & Pull Request**.
+3. Informe o objetivo da contribuição.
+4. Descreva as alterações realizadas.
+5. Informe os testes executados.
+6. Envie o Pull Request para análise.
+
+Os Pull Requests serão avaliados considerando qualidade do código, segurança, compatibilidade e alinhamento com os objetivos do projeto.
+
+## 🐛 9. Reportando problemas
+
+Ao identificar um problema, abra uma Issue no GitHub contendo:
+
+- Título objetivo.
+- Descrição do problema.
+- Etapas necessárias para reproduzi-lo.
+- Resultado esperado.
+- Resultado obtido.
+- Informações adicionais relevantes.
+
+Sempre que possível, inclua capturas de tela sem dados pessoais ou sensíveis.
+
+## 💡 10. Sugerindo funcionalidades
+
+Sugestões de melhorias são importantes para a evolução da plataforma.
+
+Ao propor uma funcionalidade, procure explicar:
+
+- Qual problema ela pretende resolver?
+- Quem será beneficiado?
+- Como funcionaria?
+- Quais melhorias traria para a experiência do usuário?
+
+As sugestões devem estar alinhadas aos princípios de cidadania, inclusão, acessibilidade e proteção dos direitos humanos.
+
+## ❤️ 11. Código de conduta
+
+Esperamos que todos os participantes mantenham um ambiente colaborativo, respeitoso e inclusivo.
+
+Não serão tolerados:
+
+- Discursos discriminatórios.
+- Racismo, xenofobia ou intolerância religiosa.
+- LGBTfobia.
+- Assédio ou intimidação.
+- Desrespeito às opiniões e diferenças individuais.
+- Qualquer comportamento que comprometa a segurança e o respeito entre colaboradores.
+
+Todas as pessoas devem ser tratadas com dignidade, independentemente de suas características, origens, identidades ou opiniões.
+
+## 📄 12. Considerações finais
+
+Contribuir com este projeto significa participar de uma iniciativa que busca aproximar a tecnologia das necessidades sociais.
+
+Cada melhoria, correção ou sugestão representa uma oportunidade de tornar a plataforma mais acessível, segura e eficiente.
+
+Agradecemos a todos que dedicam seu tempo e conhecimento para construir uma solução que valorize a cidadania, a igualdade e os direitos humanos.
+
+---
+
+<p align="center">
+  <strong>Juntos, podemos construir uma sociedade mais justa, inclusiva e sem discriminação.</strong>
+  <br>
+  Obrigado por contribuir! 💙
+</p>
