@@ -1,0 +1,30 @@
+# Dependências
+/vendor/
+/node_modules/
+
+# Configurações e dados sensíveis
+.env
+.env.*
+!.env.example
+
+# Arquivos temporários
+*.log
+*.tmp
+*.cache
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE e editor
+.vscode/
+.idea/
+
+# Testes e cobertura
+coverage/
+.phpunit.cache/
+
+# Banco de dados local
+*.sqlite
+*.sqlite3
